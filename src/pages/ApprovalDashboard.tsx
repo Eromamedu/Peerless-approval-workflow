@@ -7,10 +7,10 @@ import {
 import {
   Activity,
   ArrowRight,
-  Clock3,
+  // Clock3
   RefreshCw,
   ShieldCheck,
-  XCircle,
+  // XCircle,
 } from "lucide-react";
 
 import {
